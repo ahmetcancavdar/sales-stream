@@ -1,0 +1,13 @@
+TransactionID,Date,Product,Category,Amount,City,Region,SalesPerson
+101,2023-01-15,Laptop,Electronics,1200.00,New York,East,Alice
+102,2023-01-16,Mouse,Electronics,25.50,New York,East,Bob
+103,2023-01-17,Desk Chair,Furniture,150.00,Los Angeles,West,Charlie
+104,2023-01-20,Monitor,Electronics,300.00,Chicago,Midwest,David
+105,2023-02-05,Laptop,Electronics,1200.00,Chicago,Midwest,David
+106,2023-02-10,Desk,Furniture,450.00,Boston,East,Alice
+107,2023-02-15,Headphones,Electronics,80.00,Seattle,West,Charlie
+108,2023-03-01,Notebook,Stationery,5.00,New York,East,Bob
+109,2023-03-05,Tablet,Electronics,500.00,Los Angeles,West,Eve
+110,2023-03-10,Pen,Stationery,2.00,Chicago,Midwest,Frank
+111,2023-03-12,Monitor,Electronics,300.00,New York,East,Alice
+112,2023-03-15,Laptop,Electronics,1250.00,Seattle,West,Eve
